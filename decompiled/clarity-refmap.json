@@ -1,0 +1,32 @@
+{
+  "mappings": {
+    "com/x310/clarity/mixin/ClientConnectionMixin": {
+      "addHandlers": "Lnet/minecraft/class_2535;method_48311(Lio/netty/channel/ChannelPipeline;Lnet/minecraft/class_2598;ZLnet/minecraft/class_8762;)V"
+    },
+    "com/x310/clarity/mixin/ClientPlayerEntityMixin": {
+      "tick": "Lnet/minecraft/class_746;method_5773()V"
+    },
+    "com/x310/clarity/mixin/EntityRendererMixin": {
+      "getDisplayName": "Lnet/minecraft/class_897;method_62426(Lnet/minecraft/class_1297;)Lnet/minecraft/class_2561;"
+    },
+    "com/x310/clarity/mixin/LoginHandlerMixin": {
+      "onSuccess": "Lnet/minecraft/class_635;method_12588(Lnet/minecraft/class_2901;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/x310/clarity/mixin/ClientConnectionMixin": {
+        "addHandlers": "Lnet/minecraft/class_2535;method_48311(Lio/netty/channel/ChannelPipeline;Lnet/minecraft/class_2598;ZLnet/minecraft/class_8762;)V"
+      },
+      "com/x310/clarity/mixin/ClientPlayerEntityMixin": {
+        "tick": "Lnet/minecraft/class_746;method_5773()V"
+      },
+      "com/x310/clarity/mixin/EntityRendererMixin": {
+        "getDisplayName": "Lnet/minecraft/class_897;method_62426(Lnet/minecraft/class_1297;)Lnet/minecraft/class_2561;"
+      },
+      "com/x310/clarity/mixin/LoginHandlerMixin": {
+        "onSuccess": "Lnet/minecraft/class_635;method_12588(Lnet/minecraft/class_2901;)V"
+      }
+    }
+  }
+}
